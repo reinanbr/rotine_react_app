@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#6200EA"/>
+  
+  <!-- Calendar icon -->
+  <rect x="96" y="128" width="320" height="256" rx="24" fill="white" stroke="none"/>
+  
+  <!-- Calendar rings -->
+  <circle cx="176" cy="96" r="8" fill="white"/>
+  <circle cx="256" cy="96" r="8" fill="white"/>
+  <circle cx="336" cy="96" r="8" fill="white"/>
+  
+  <!-- Calendar lines -->
+  <rect x="96" y="144" width="320" height="4" fill="#E0E0E0"/>
+  <rect x="96" y="192" width="320" height="2" fill="#E0E0E0"/>
+  <rect x="96" y="224" width="320" height="2" fill="#E0E0E0"/>
+  <rect x="96" y="256" width="320" height="2" fill="#E0E0E0"/>
+  <rect x="96" y="288" width="320" height="2" fill="#E0E0E0"/>
+  <rect x="96" y="320" width="320" height="2" fill="#E0E0E0"/>
+  
+  <!-- Checkmarks -->
+  <path d="M 136 200 L 148 212 L 168 192" stroke="#6200EA" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 200 232 L 212 244 L 232 224" stroke="#6200EA" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 264 264 L 276 276 L 296 256" stroke="#6200EA" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Title -->
+  <text x="256" y="448" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">Weekly</text>
+  <text x="256" y="480" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">Routine</text>
+</svg>
